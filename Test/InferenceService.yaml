@@ -10,7 +10,7 @@ spec:
       args:
         - --model_id=mi-org/gemma-2b-finetuned
         - --backend=huggingface
-        - --dtype=float16
+        - --dtype=float32
         - --max_model_len=8192
       resources:
         limits:
