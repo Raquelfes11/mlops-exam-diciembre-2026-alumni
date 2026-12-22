@@ -19,3 +19,6 @@ spec:
         requests:
           cpu: "2"
           memory: "12Gi"
+      env:
+        name: HF_TOKEN
+        secret: YES
